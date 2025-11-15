@@ -1,0 +1,56 @@
+ package cons;
+
+import java.util.Scanner;
+
+public class Student {
+	
+	
+String name; 
+int  id;
+int age;
+int marks;
+double money;
+double	inputMoney;
+Student(String l , int a, int b, int c , double d , double h){
+	name = l;
+	id = a;
+	age = b;
+	marks = c;
+	money=d;
+	inputMoney = h; 
+	
+
+	
+}
+
+double AddMoney() {
+	return money+=inputMoney;
+	
+}
+
+
+public static void main(String[]args) {
+	Scanner scn = new Scanner(System.in);
+	System.out.println("Veuillez rentrez le name ");
+	String name = scn.nextLine();
+	System.out.println("Entrez le id ");
+	int id =scn.nextInt();
+	System.out.println("Entrez age : ");
+	int age = scn.nextInt();
+	System.out.println("Entrez marks : ");
+	int marks = scn.nextInt();
+	System.out.println("Entrez money : ");
+	double money = scn.nextDouble();
+	System.out.println("Entrez input money : ");
+	double inputMoney = scn.nextDouble();
+	Student student1  = new Student(name, id,age,marks,money, inputMoney);
+	System.out.println(student1.name);
+	System.out.println(student1.id);
+	System.out.println(student1.age);
+	System.out.println(student1.marks);
+	System.out.println(student1.money );
+	System.out.println(student1.inputMoney );
+	System.out.println(student1.AddMoney());
+}
+
+}

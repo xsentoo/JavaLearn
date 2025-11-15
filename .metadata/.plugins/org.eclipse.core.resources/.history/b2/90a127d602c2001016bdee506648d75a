@@ -1,0 +1,37 @@
+ package cons;
+
+public class Student {
+	int marks ; 
+	String name;
+	
+	Student(int a ){
+		System.out.println(a);
+		System.out.println("appelle la constructeur ");
+		
+		
+		
+	}
+	
+	
+	public static void main (String[]args) {
+			Student ob1 = new Student(10);
+			System.out.println(ob1.marks);
+			
+		}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+}

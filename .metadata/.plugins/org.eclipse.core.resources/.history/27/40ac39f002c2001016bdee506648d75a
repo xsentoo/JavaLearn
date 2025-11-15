@@ -1,0 +1,19 @@
+ package cons;
+
+public class Student {
+	
+	
+String name; 
+int  id;
+int age;
+int marks;
+double money;
+
+
+
+
+public static void main(String[]args) {
+	Student sudent1  = new Student();
+}
+
+}

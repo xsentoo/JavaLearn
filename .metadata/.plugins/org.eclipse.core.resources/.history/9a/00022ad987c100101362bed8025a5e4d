@@ -1,0 +1,23 @@
+package com.bankManagement;
+
+import java.util.Scanner;
+
+public class MainManagement {
+
+	public static void main(String[] args) {
+		Scanner scanner = new Scanner(System.in);
+		
+		while(true) {
+		System.out.println("Bienvenue a banque de france ");
+		System.out.println("1.Voir le compte");
+		System.out.println("2.Depot");
+		System.out.println("3.Retrait");
+		System.out.println("4.Voir le solde");
+		System.out.println("5.Voir le interet ajouter sur solde ");
+		System.out.println("6.quitter");
+		
+		
+
+	}}
+
+}

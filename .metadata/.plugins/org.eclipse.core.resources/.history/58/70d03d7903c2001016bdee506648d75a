@@ -1,0 +1,26 @@
+ package cons;
+
+public class Student {
+	
+	
+String name; 
+int  id;
+int age;
+int marks;
+double money;
+
+Student(int a, int b, int c , double d ){
+	id = a;
+	age = b;
+	marks = c;
+	money=d;
+	
+}
+
+
+public static void main(String[]args) {
+	Student student1  = new Student(1, 10,98,10000);
+	System.out.println(student1.age+ student1.money);
+}
+
+}
